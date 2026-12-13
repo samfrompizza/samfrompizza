@@ -1,4 +1,4 @@
-# Gasem Almajarish
+# Gasem Al Mazharish
 
 Robotics software engineer working on panoramic computer vision at the V. A. Trapeznikov Institute of Control Sciences, Russian Academy of Sciences. MSc student at MIPT.
 
@@ -13,6 +13,7 @@ I build C++ tools for camera geometry, real-time video and robot perception. My 
 | [Offline 360 CV](https://github.com/samfrompizza/offline-360-cv) | OpenCV pipeline for detecting and tracking small moving objects in panoramic recordings. |
 | [RGBW I²C Driver](https://github.com/samfrompizza/rgbw-driver-i2c) | C99 embedded driver with a mockable I²C interface, host tests and GitHub Actions. |
 | [Ellipse Detection](https://github.com/samfrompizza/Ellipses) | Classical vision experiment on noisy synthetic images, with results at several noise levels. |
+| [Stepper Synth](https://github.com/tndrd/stepper-synth) | Contributed [USB-MIDI packet parsing and note-to-period conversion](https://github.com/tndrd/stepper-synth/pull/1) to an STM32 and FreeRTOS project. |
 
 ## Publication
 
