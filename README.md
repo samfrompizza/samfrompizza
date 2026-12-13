@@ -1,25 +1,21 @@
-# Привет! 👋 Меня зовут Гасем 
+# Gasem Almajarish
 
-📍 Локация: Москва, Россия  
-🎓 Образование: 4 курс ФРКТ МФТИ, специальность "Прикладная математика и Физика"  
+Robotics software engineer working on panoramic computer vision at the V. A. Trapeznikov Institute of Control Sciences, Russian Academy of Sciences. MSc student at MIPT.
 
----
+I build C++ tools for camera geometry, real-time video and robot perception. My work spans fisheye calibration, spherical reprojection, marker detection and range estimation, and integration with ROS 2.
 
-### 🛠️ Технологический стек
-Технологии  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" title="Python"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40" title="Scikit-learn"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original-wordmark.svg" width="40" height="40" title="Numpy"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-plain-wordmark.svg" width="40" height="40" title="Pandas"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" width="40" height="40" title="C"/>
+## Selected projects
 
-Инструменты  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" width="40" height="40" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" title="Jupyter"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" title="bash"/>
+| Project | What to look at |
+| --- | --- |
+| [Omnidirectional Projection](https://github.com/samfrompizza/omnidirectional-projection) | C++17 application for dual-fisheye capture and replay, interactive spherical views, ArUco detection and per-stage timing. |
+| [Insta360 Perception](https://github.com/samfrompizza/insta360_perception) | ROS 2 packages for camera geometry and marker range estimation, with C++ cores and hardware-independent tests. |
+| [Offline 360 CV](https://github.com/samfrompizza/offline-360-cv) | OpenCV pipeline for detecting and tracking small moving objects in panoramic recordings. |
+| [RGBW I²C Driver](https://github.com/samfrompizza/rgbw-driver-i2c) | C99 embedded driver with a mockable I²C interface, host tests and GitHub Actions. |
+| [Ellipse Detection](https://github.com/samfrompizza/Ellipses) | Classical vision experiment on noisy synthetic images, with results at several noise levels. |
 
----
+## Publication
 
-### 📫 Контакты
-- 📧 Email: [gasemalmajarish@mail.ru](mailto:gasemalmajarish@mail.ru)
-- 📱 Telegram: [@galmajarish](https://t.me/galmajarish)
+First author of [a study on panoramic video and immersive operator interfaces for mobile robots](https://doi.org/10.25728/ubs.2026.122.13), *Large-Scale Systems Control*, 122, 311–331 (2026).
+
+[Email](mailto:gasemalmajarish@mail.ru) · [Telegram](https://t.me/galmajarish)
